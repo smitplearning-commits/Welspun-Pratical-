@@ -1,0 +1,12 @@
+D:\WelSpun Technology  Pratical\SqlHelper\bin\Debug\net8.0\SqlHelper.deps.json
+D:\WelSpun Technology  Pratical\SqlHelper\bin\Debug\net8.0\SqlHelper.dll
+D:\WelSpun Technology  Pratical\SqlHelper\bin\Debug\net8.0\SqlHelper.pdb
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.csproj.AssemblyReference.cache
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.AssemblyInfoInputs.cache
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.AssemblyInfo.cs
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.csproj.CoreCompileInputs.cache
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.dll
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\refint\SqlHelper.dll
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\SqlHelper.pdb
+D:\WelSpun Technology  Pratical\SqlHelper\obj\Debug\net8.0\ref\SqlHelper.dll
