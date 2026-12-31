@@ -6,7 +6,7 @@ async function request(url, options = {}) {
       : 'application/json' },
     ...options,
   });
-  // fetch does not throw on 4xx/5xx, so check it ourselves
+  
   if (!response.ok) throw new Error(`Request failed (${response.status})`);
   return response.status === 204 ? null : response.json();
 }

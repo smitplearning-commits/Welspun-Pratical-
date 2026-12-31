@@ -16,8 +16,6 @@ export default function TodoForm({ todo, onSave, onCancel }) {
     setSaving(true);
     const success = await onSave({ title: title.trim(), completed });
     setSaving(false);
-
-    // clear only after a successful create, so input is not lost on failure
     if (success && !todo) {
       setTitle('');
       setCompleted(false);
